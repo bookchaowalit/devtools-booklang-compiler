@@ -9,3 +9,8 @@ coverage/
 *.ir.json
 .coverage
 .coverage.*
+
+# environment files
+.env
+.env.*
+!.env.example
